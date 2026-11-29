@@ -111,3 +111,65 @@ pre{max-width:100%;overflow-x:auto;padding:18px;background:#f6f7f8}code{font-siz
   line-height: 1.65;
   margin: 22px 0 14px;
 }
+
+/* KAIROS media: keep portrait choreography compact and field-test videos readable. */
+.dance-additional-short {
+  width: min(100%, 230px);
+  margin: 14px 0 32px;
+}
+.dance-additional-short .video--portrait {
+  width: 100%;
+  max-width: none;
+}
+.dance-additional-short .video-frame {
+  aspect-ratio: 9 / 16;
+}
+.dance-additional-short .video figcaption a {
+  display: block;
+  margin-left: 0;
+}
+
+.jtbc-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px;
+  margin: 22px 0 42px;
+}
+.jtbc-media > * {
+  min-width: 0;
+}
+.site-main .jtbc-still {
+  width: 100%;
+  margin: 0;
+}
+.jtbc-media .video-frame {
+  aspect-ratio: 16 / 9;
+}
+.jtbc-media .video figcaption {
+  overflow-wrap: break-word;
+}
+
+.outdoor-test-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px;
+  margin: 22px 0 42px;
+}
+.outdoor-test-grid > * {
+  min-width: 0;
+}
+.outdoor-test-grid .video figcaption {
+  overflow-wrap: break-word;
+}
+@media (max-width: 640px) {
+  .jtbc-media,
+  .outdoor-test-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .dance-additional-short {
+    width: min(100%, 210px);
+  }
+}
