@@ -59,9 +59,9 @@ KAIROS was featured in JTBC's *과학기술, 대한민국 100년*. The coverage 
   {% include youtube.html id="quhEdfiPNH8" title="JTBC · KAIROS introduction and obstacle crossing" %}
 </div>
 
-### Outdoor walking tests · KIMM
+### Outdoor walking tests · KIMM campus
 
-These two recordings show extended outdoor walking tests around KIMM, including movement along campus roads and pedestrian paths.
+These two recordings show extended KAIROS walking tests conducted on the KIMM campus, along its roads and pedestrian paths.
 
 <div class="outdoor-test-grid" aria-label="KIMM outdoor walking test recordings">
   {% include youtube.html id="JCfex2RtoUY" title="KIMM outdoor walking test · Recording 1" %}
