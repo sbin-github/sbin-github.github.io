@@ -47,7 +47,7 @@ The *Bang Bang Bang* dance used the same training methodology as the earlier *Bo
   {% include youtube.html id="nzIcsEBgeas" title="KAIROS · Bang Bang Bang dance (Short)" portrait=true %}
 </div>
 
-### KAIROS featured on JTBC
+<h3 id="jtbc-kairos">KAIROS featured on JTBC</h3>
 
 KAIROS was featured in JTBC's *과학기술, 대한민국 100년*. The coverage included an interview at KIMM and a walking test over a floor obstacle. We also demonstrated the *Bombastic* dance for JTBC.
 

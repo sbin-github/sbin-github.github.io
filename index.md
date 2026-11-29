@@ -29,6 +29,18 @@ description: "Seongbin An — KIMM researcher working on humanoid locomotion, mo
   </figure>
 </div>
 
+<div class="home-work home-jtbc">
+  <div>
+    <h3>JTBC · KAIROS feature</h3>
+    <p>KAIROS was featured in JTBC's <em>과학기술, 대한민국 100년</em>, including a laboratory interview, an obstacle-crossing test, and our <em>Bombastic</em> dance demonstration.</p>
+    <p><a href="{{ '/projects' | relative_url }}#jtbc-kairos">JTBC feature and video</a></p>
+  </div>
+  <figure class="project-photo">
+    <img src="{{ '/images/kairos-jtbc-broadcast.webp' | relative_url }}" alt="JTBC broadcast interview with humanoid robots in KIMM's laboratory" width="700" height="388" loading="lazy">
+    <figcaption>KAIROS featured on JTBC.</figcaption>
+  </figure>
+</div>
+
 ## Research interests
 
 Humanoid locomotion and whole-body coordination; reinforcement learning and model predictive control; actuator and mechanism modeling; sim-to-real integration. Earlier work includes wearable robot control, soft sensing, and human-motion measurement.
