@@ -17,7 +17,7 @@ description: "Research projects in humanoid robotics, robot control, wearable ro
 
 ### Public KAIROS demonstrations · KIMM (2026)
 
-The demonstrations below highlight my work on locomotion and learned motion policies for KAIROS, developed as part of KIMM's humanoid robotics program.
+My work on KAIROS focuses on locomotion and learned motion policies. The following public demonstrations show these policies running on the robots.
 
 #### KAIROS v0.5 · Locomotion demonstration (2026)
 
@@ -34,14 +34,14 @@ I developed the **KAIROS v0.5 locomotion policy** and was responsible for **both
 
 For the **2026 Global Forum on Mechanical Engineering**, I developed locomotion and dance policies for **one KAIROS humanoid** and operated that robot during the demonstration.
 
-The *Bang Bang Bang* dance was trained using the same methodology as the earlier *Bombastic* routine. These recordings show the dance-policy work on KAIROS hardware.
+The *Bang Bang Bang* dance used the same training methodology as the earlier *Bombastic* routine.
 
 <div class="shorts-grid" aria-label="KAIROS v0.7 dance recordings">
   {% include youtube.html id="8QGEmvraAzk" title="KAIROS v0.7 · Recording 1 (Short)" portrait=true %}
   {% include youtube.html id="oMeD6C6RK9s" title="KAIROS v0.7 · Recording 2" portrait=true %}
 </div>
 
-**Bang Bang Bang · Dance demonstration**
+**Bang Bang Bang**
 
 <div class="dance-additional-short">
   {% include youtube.html id="nzIcsEBgeas" title="KAIROS · Bang Bang Bang dance (Short)" portrait=true %}
@@ -61,7 +61,7 @@ KAIROS was featured in JTBC's *과학기술, 대한민국 100년*. The coverage 
 
 ### Outdoor walking tests · KIMM
 
-These recordings document extended KAIROS walking tests on outdoor routes around KIMM, moving beyond the controlled conditions of the laboratory.
+These two recordings show extended outdoor walking tests around KIMM, including movement along campus roads and pedestrian paths.
 
 <div class="outdoor-test-grid" aria-label="KIMM outdoor walking test recordings">
   {% include youtube.html id="JCfex2RtoUY" title="KIMM outdoor walking test · Recording 1" %}
