@@ -173,3 +173,14 @@ pre{max-width:100%;overflow-x:auto;padding:18px;background:#f6f7f8}code{font-siz
     width: min(100%, 210px);
   }
 }
+
+/* Keep the homepage JTBC feature aligned with the existing KAIROS editorial grid. */
+.home-jtbc {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.home-jtbc .project-photo {
+  width: 100%;
+  margin: 0;
+}
