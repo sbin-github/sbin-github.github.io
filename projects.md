@@ -34,14 +34,41 @@ I developed the **KAIROS v0.5 locomotion policy** and was responsible for **both
 
 I developed **locomotion and dancing policies for one KAIROS humanoid** demonstrated at the **2026 Global Forum on Mechanical Engineering** and was responsible for that robot during the demonstration, rather than both robots featured at the event.
 
-The two videos document separate recordings from the KAIROS v0.7 project.
+The two existing recordings document the KAIROS v0.7 dance work, including the earlier *Bombastic* routine.
 
-<div class="shorts-grid" aria-label="KAIROS v0.7 demonstration videos">
+<div class="shorts-grid" aria-label="KAIROS v0.7 dance recordings">
   {% include youtube.html id="8QGEmvraAzk" title="KAIROS v0.7 · Recording 1 (Short)" portrait=true %}
   {% include youtube.html id="oMeD6C6RK9s" title="KAIROS v0.7 · Recording 2" portrait=true %}
 </div>
 
+**Bang Bang Bang · Additional dance routine.** This KAIROS dance uses the same training methodology as the earlier *Bombastic* work.
+
+<div class="dance-additional-short">
+  {% include youtube.html id="nzIcsEBgeas" title="KAIROS · Bang Bang Bang dance (Short)" portrait=true %}
+</div>
+
 These demonstrations are part of KIMM's collaborative humanoid program. The responsibilities described above refer specifically to my policy-development and robot-operation contributions.
+
+### JTBC · Introduction to KAIROS
+
+JTBC introduced KIMM's KAIROS humanoid robots in a television segment. The broadcast still below shows the laboratory interview, while the accompanying clip includes an indoor floor-obstacle walking demonstration.
+
+<div class="jtbc-media">
+  <figure class="project-photo jtbc-still">
+    <img src="{{ '/images/kairos-jtbc-broadcast.webp' | relative_url }}" alt="JTBC broadcast frame showing a researcher seated in KIMM's robotics laboratory with several humanoid robots" width="760" height="421" loading="lazy">
+    <figcaption>Broadcast still from JTBC's <em>과학기술, 대한민국 100년</em>.</figcaption>
+  </figure>
+  {% include youtube.html id="quhEdfiPNH8" title="JTBC · KAIROS introduction and obstacle crossing" %}
+</div>
+
+### Outdoor walking tests · KIMM
+
+Two long-form recordings of outdoor KAIROS walking tests conducted around the KIMM facility. These field tests are presented separately from the dance demonstrations and television coverage.
+
+<div class="outdoor-test-grid" aria-label="KIMM outdoor walking test recordings">
+  {% include youtube.html id="JCfex2RtoUY" title="KIMM outdoor walking test · Recording 1" %}
+  {% include youtube.html id="rTbhXeUsLXk" title="KIMM outdoor walking test · Recording 2" %}
+</div>
 
 ### Learning-based locomotion and sim-to-real (2026–present)
 
