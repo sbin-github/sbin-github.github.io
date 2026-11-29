@@ -1,12 +1,21 @@
-# Single source for the homepage and Publications page.
-# No links in individual citation entries. Author's Scholar listing is the source.
-- id: pmmg-gesture
-  category: journal
-  year: 2024
-  authors: '<strong>S. An</strong>, J. Feng, E. Song, K. Kong, J. Kim, and H. Choi'
-  title: High-Accuracy Hand Gesture Recognition on the Wrist Tendon Group Using Pneumatic Mechanomyography (pMMG)
-  venue: IEEE Transactions on Industrial Informatics
-  note: online 2023
+# Shared bibliography for the homepage and Publications page.
+# Keep entries unlinked. ICCR 2026 manuscripts are accepted, not yet published.
+- id: iccr-2026-bandwidth-randomization
+  category: international
+  year: 2026
+  authors: '<strong>Seongbin An</strong>, Jongcheon Park, Junhyeong Kim, Jaebeom Jo, Yecheol Moon, Hyeonmok Jung, Jongwoo Park, Dongil Park, Chanhun Park, and Munyu Kim'
+  title: Robust Zero-Shot Humanoid Locomotion under Actuator Response Uncertainty via Torque-Path Bandwidth Randomization
+  venue: 8th International Conference on Control and Robotics (ICCR)
+  note: Accepted
+  selected: true
+
+- id: iccr-2026-parallel-ankle
+  category: international
+  year: 2026
+  authors: '<strong>Seongbin An</strong>, Hyeonmok Jung, Munyu Kim, Junhyeong Kim, Sohee Park, Jongwoo Park, Hyunuk Seo, Hyeonggyu Kim, Jongcheon Park, and Dongil Park'
+  title: Geometry Optimization of a Parallel Humanoid Ankle for Coupled Pitch–Roll Torque Capacity
+  venue: 8th International Conference on Control and Robotics (ICCR)
+  note: Accepted
   selected: true
 
 - id: qp-design
@@ -15,6 +24,15 @@
   authors: '<strong>S. An</strong>, Y. H. Lee, Y. Lee, and S. Choi'
   title: QP-Based Optimal Design of Rifling Twist to Reduce Rifling Force
   venue: 34th International Symposium on Ballistics
+  selected: true
+
+- id: pmmg-gesture
+  category: journal
+  year: 2024
+  authors: '<strong>S. An</strong>, J. Feng, E. Song, K. Kong, J. Kim, and H. Choi'
+  title: High-Accuracy Hand Gesture Recognition on the Wrist Tendon Group Using Pneumatic Mechanomyography (pMMG)
+  venue: IEEE Transactions on Industrial Informatics
+  note: online 2023
   selected: true
 
 - id: leaf-fsr
