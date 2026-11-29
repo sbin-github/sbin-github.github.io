@@ -17,11 +17,11 @@ description: "Research projects in humanoid robotics, robot control, wearable ro
 
 ### Public KAIROS demonstrations · KIMM (2026)
 
-These examples describe my control-policy contributions to public KIMM demonstrations. The KAIROS robots are team-developed platforms; my role was the locomotion and motion-policy work described below.
+The demonstrations below highlight my work on locomotion and learned motion policies for KAIROS, developed as part of KIMM's humanoid robotics program.
 
-#### KAIROS v0.5 · Locomotion policy for both demonstration robots (2026)
+#### KAIROS v0.5 · Locomotion demonstration (2026)
 
-I developed the **KAIROS v0.5 locomotion policy** and was responsible for **both KAIROS humanoid robots** presented at KIMM's 50th-anniversary unveiling.
+I developed the **KAIROS v0.5 locomotion policy** and was responsible for **both humanoids** during KIMM's 50th-anniversary demonstration.
 
 <figure class="project-photo">
   <img src="{{ '/images/kairos-v05-anniversary.jpg' | relative_url }}" alt="Both KAIROS humanoid robots demonstrated during KIMM's 50th-anniversary event" width="600" height="399" loading="lazy">
@@ -30,28 +30,26 @@ I developed the **KAIROS v0.5 locomotion policy** and was responsible for **both
 
 [KIMM announcement](https://www.kimm.re.kr/eng/sub011001/view/id/1565)
 
-#### KAIROS v0.7 · Locomotion and dancing policies for one forum robot (2026)
+#### KAIROS v0.7 · Locomotion and dance (2026)
 
-I developed **locomotion and dancing policies for one KAIROS humanoid** demonstrated at the **2026 Global Forum on Mechanical Engineering** and was responsible for that robot during the demonstration, rather than both robots featured at the event.
+For the **2026 Global Forum on Mechanical Engineering**, I developed locomotion and dance policies for **one KAIROS humanoid** and operated that robot during the demonstration.
 
-The two existing recordings document the KAIROS v0.7 dance work, including the earlier *Bombastic* routine.
+The *Bang Bang Bang* dance was trained using the same methodology as the earlier *Bombastic* routine. These recordings show the dance-policy work on KAIROS hardware.
 
 <div class="shorts-grid" aria-label="KAIROS v0.7 dance recordings">
   {% include youtube.html id="8QGEmvraAzk" title="KAIROS v0.7 · Recording 1 (Short)" portrait=true %}
   {% include youtube.html id="oMeD6C6RK9s" title="KAIROS v0.7 · Recording 2" portrait=true %}
 </div>
 
-**Bang Bang Bang · Additional dance routine.** This KAIROS dance uses the same training methodology as the earlier *Bombastic* work.
+**Bang Bang Bang · Dance demonstration**
 
 <div class="dance-additional-short">
   {% include youtube.html id="nzIcsEBgeas" title="KAIROS · Bang Bang Bang dance (Short)" portrait=true %}
 </div>
 
-These demonstrations are part of KIMM's collaborative humanoid program. The responsibilities described above refer specifically to my policy-development and robot-operation contributions.
+### KAIROS featured on JTBC
 
-### JTBC · Introduction to KAIROS
-
-JTBC introduced KIMM's KAIROS humanoid robots in a television segment. The broadcast still below shows the laboratory interview, while the accompanying clip includes an indoor floor-obstacle walking demonstration.
+KAIROS was featured in JTBC's *과학기술, 대한민국 100년*. The coverage includes an interview at KIMM and a laboratory walking test in which the robot steps over a floor obstacle.
 
 <div class="jtbc-media">
   <figure class="project-photo jtbc-still">
@@ -63,7 +61,7 @@ JTBC introduced KIMM's KAIROS humanoid robots in a television segment. The broad
 
 ### Outdoor walking tests · KIMM
 
-Two long-form recordings of outdoor KAIROS walking tests conducted around the KIMM facility. These field tests are presented separately from the dance demonstrations and television coverage.
+These recordings document extended KAIROS walking tests on outdoor routes around KIMM, moving beyond the controlled conditions of the laboratory.
 
 <div class="outdoor-test-grid" aria-label="KIMM outdoor walking test recordings">
   {% include youtube.html id="JCfex2RtoUY" title="KIMM outdoor walking test · Recording 1" %}
