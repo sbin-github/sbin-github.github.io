@@ -70,7 +70,7 @@ These two recordings show extended KAIROS walking tests conducted on the KIMM ca
 
 ### Whole-body teleoperation · KAIROS (2026)
 
-An initial whole-body teleoperation test on KAIROS. The video shows an operator wearing a head-mounted device performing arm raises and a squat while the humanoid makes corresponding upper- and lower-body movements.
+In this initial whole-body teleoperation test, I operated KAIROS while wearing a **PICO 4** headset. The video shows KAIROS performing corresponding arm and lower-body movements as I move.
 
 <div class="teleoperation-video">
   {% include youtube.html id="uwtXa9H2cNQ" title="KAIROS · Whole-body teleoperation (first test)" %}
