@@ -68,6 +68,14 @@ These two recordings show extended KAIROS walking tests conducted on the KIMM ca
   {% include youtube.html id="rTbhXeUsLXk" title="KIMM outdoor walking test · Recording 2" %}
 </div>
 
+### Whole-body teleoperation · KAIROS (2026)
+
+An initial whole-body teleoperation test on KAIROS. The video shows an operator wearing a head-mounted device performing arm raises and a squat while the humanoid makes corresponding upper- and lower-body movements.
+
+<div class="teleoperation-video">
+  {% include youtube.html id="uwtXa9H2cNQ" title="KAIROS · Whole-body teleoperation (first test)" %}
+</div>
+
 ### Learning-based locomotion and sim-to-real (2026–present)
 
 Developing reinforcement-learning methods for humanoid locomotion with an emphasis on physical deployment. The work connects simulation fidelity, actuator dynamics, feedback interfaces, and robust behavior on hardware.
