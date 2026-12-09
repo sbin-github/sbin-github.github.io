@@ -184,3 +184,12 @@ pre{max-width:100%;overflow-x:auto;padding:18px;background:#f6f7f8}code{font-siz
   width: 100%;
   margin: 0;
 }
+
+/* Compact single-video presentation for the initial KAIROS teleoperation test. */
+.teleoperation-video {
+  width: min(100%, 560px);
+  margin: 20px 0 34px;
+}
+.teleoperation-video .video {
+  width: 100%;
+}
