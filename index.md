@@ -6,7 +6,7 @@ description: "Seongbin An — KIMM researcher working on humanoid locomotion, mo
 
 # Seongbin An
 
-<p class="role">Robotics researcher · Korea Institute of Machinery and Materials (KIMM)</p>
+<p class="role">Researcher · Advanced Robotics Research Center · Korea Institute of Machinery and Materials (KIMM)</p>
 
 <div class="intro">
 <p>My work is in the control of physical robots, particularly humanoid locomotion. I develop and deploy reinforcement-learning policies and study the actuator dynamics, feedback control, and system integration that determine their behavior on real hardware.</p>
@@ -49,7 +49,7 @@ Humanoid locomotion and whole-body coordination; reinforcement learning and mode
 
 <dl class="experience">
   <dt>Korea Institute of Machinery and Materials (KIMM) · 2025–</dt>
-  <dd>Humanoid locomotion policy development, actuator dynamics, and deployment of learned control policies on KAIROS.</dd>
+  <dd>Advanced Robotics Research Center. Humanoid locomotion policy development, actuator dynamics, and deployment of learned control policies on KAIROS.</dd>
   <dt>Agency for Defense Development (ADD) · 2024–2025</dt>
   <dd>Motion planning, nonlinear model predictive control, and numerical optimization.</dd>
   <dt>KAIST EXO Lab · 2021–2023</dt>
