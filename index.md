@@ -49,7 +49,7 @@ Humanoid locomotion and whole-body coordination; reinforcement learning and mode
 
 <dl class="experience">
   <dt>Korea Institute of Machinery and Materials (KIMM) · 2025–</dt>
-  <dd>Advanced Robotics Research Center. Humanoid locomotion policy development, actuator dynamics, and deployment of learned control policies on KAIROS.</dd>
+  <dd>Advanced Robotics Research Center — humanoid locomotion policy development, actuator dynamics, and deployment of learned control policies on KAIROS.</dd>
   <dt>Agency for Defense Development (ADD) · 2024–2025</dt>
   <dd>Motion planning, nonlinear model predictive control, and numerical optimization.</dd>
   <dt>KAIST EXO Lab · 2021–2023</dt>
